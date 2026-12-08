@@ -1,0 +1,17 @@
+<section id="how-found" class="alt">
+<p class="eyebrow">How the opener worked</p>
+<h2>The description is the search</h2>
+<div class="code" style="--i:0">
+<p class="file">furnace-filter-size.md</p>
+<p>---</p>
+<p><span class="k">name:</span> furnace-filter-size</p>
+<p><span class="k">description:</span> What size furnace filter do I buy for the house, and what are the dimensions to match when picking up replacements?</p>
+<p>---</p>
+</div>
+<div class="code" style="--i:1">
+<p class="file">index.md, generated from every note’s description</p>
+<p>- <span class="k">[[furnace-filter-size]]</span> — What size furnace filter do I buy for the house…</p>
+</div>
+<p class="lead">Claude reads the index first and matches my question to a note by meaning, not keywords.</p>
+<aside>Each note’s description states the question it answers. A git hook (and now a GitHub Action) rebuilds index.md from those lines. Claude reads the whole index, picks the note, then reads it.</aside>
+</section>
