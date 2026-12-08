@@ -11,7 +11,7 @@ connected and projected.
 
 ## 1. Opener
 
-- Ask the laptop: "What size furnace filter do I buy?" Claude answers from the
+- Ask the laptop: "What size furnace filter do I need?" Claude answers from the
   reviewed `furnace-filter-size` note in the library.
 - Handoff from Duane and the exact opening line: ad-libbed.
 
