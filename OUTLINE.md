@@ -17,7 +17,7 @@ connected and projected.
 
 ## 2. The problem
 
-- Story (ad-libbed, not on a slide): changing how the home lab's SSL certs
+- Story (ad-libbed, not on a slide): changing how the home server's SSL certs
   renew, and having to dig through the old server to remember how it was set up.
 - You figure something out once, and then lose it.
 - Notes apps didn't fix it. Capture was never the problem; finding things again
