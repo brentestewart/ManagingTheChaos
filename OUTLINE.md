@@ -89,8 +89,8 @@ Next:
 ## 6. Takeaways
 
 1. Point your developer habits at your own life.
-2. Don't rely on the AI's memory. Keep the knowledge in something you own and
-   manage.
+2. Don't store your knowledge in someone else's app. Keep it in something you
+   own and manage.
 3. Make it easy enough that you'll actually use it.
 
 Handoff: ad-libbed.
